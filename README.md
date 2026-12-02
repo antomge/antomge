@@ -2,7 +2,7 @@
 
 4th-year engineering student at **ESIEA** (France), focusing on **cloud infrastructure and FinOps**: making the cloud both reliable and cost-efficient.
 
-🎯 Looking for a **4–5 month internship from April 2027** in cloud / FinOps, in Luxembourg, Norway or Switzerland.
+🎯 Looking for a **4–5 month internship from April 2027** in cloud / FinOps, in Luxembourg, Norway, Switzerland or Germany.
 
 ## ⭐ Featured project
 **[home-cloud](https://github.com/antomge/home-cloud)**: a miniature enterprise cloud on an old PC. Proxmox VE, LXC containers, zero-trust access with Tailscale, private DNS, automatic HTTPS, backups, monitoring, and a **FinOps showback page** that measures real energy use and compares the cost with live Azure prices (≈ €13/month at home vs ≈ €260/month on Azure).
